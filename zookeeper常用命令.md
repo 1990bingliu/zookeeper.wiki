@@ -1,0 +1,61 @@
+### 常用的操作命令
+
+1. 查看节点内容`$ ls /`
+```
+[zk: localhost:2181(CONNECTED) 56] ls /
+[zookeeper]
+```
+与linux文件目录系统类似 `/`为根节点
+
+2. 创建一个新的znode `$ create /<new_node> '<data>'`
+```
+[zk: localhost:2181(CONNECTED) 58] create /username bing
+Created /username
+```
+
+3. 获取节点数据 `$ get /<node_name>`
+```
+[zk: localhost:2181(CONNECTED) 59] get /username
+bing
+cZxid = 0x14
+ctime = Sat Jul 27 17:36:12 CST 2019
+mZxid = 0x14
+mtime = Sat Jul 27 17:36:12 CST 2019
+pZxid = 0x14
+cversion = 0
+dataVersion = 0
+aclVersion = 0
+ephemeralOwner = 0x0
+dataLength = 4
+numChildren = 0
+```
+
+4. 重新设置字符串 `$ set /username cat`
+```
+[zk: localhost:2181(CONNECTED) 60] set /username cat
+cZxid = 0x14
+ctime = Sat Jul 27 17:36:12 CST 2019
+mZxid = 0x15
+mtime = Sat Jul 27 17:38:14 CST 2019
+pZxid = 0x14
+cversion = 0
+dataVersion = 1
+aclVersion = 0
+ephemeralOwner = 0x0
+dataLength = 3
+numChildren = 0
+
+[zk: localhost:2181(CONNECTED) 61] get /username
+cat
+cZxid = 0x14
+ctime = Sat Jul 27 17:36:12 CST 2019
+mZxid = 0x15
+mtime = Sat Jul 27 17:38:14 CST 2019
+pZxid = 0x14
+cversion = 0
+dataVersion = 1
+aclVersion = 0
+ephemeralOwner = 0x0
+dataLength = 3
+numChildren = 0
+```
