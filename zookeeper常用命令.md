@@ -12,6 +12,7 @@
 [zk: localhost:2181(CONNECTED) 58] create /username bing
 Created /username
 ```
+创建临时节点，加参数 `-e` 及 `$ create -e /<node> <data>`
 
 3. 获取节点数据 `$ get /<node_name>`
 ```
