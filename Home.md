@@ -21,5 +21,10 @@ cd zookeeper-3.4.14
 cp conf/zoo_sample.cfg conf/zoo.cfg
 gedit conf/zoo.cfg
 ```
-
+配置信息
+```
+tickTime 单位为微秒，用于session注册和客户端和ZooKeeper服务的心跳周期。session超时时长最小为 tickTime的两倍
+dataDir ZooKeeper的状态存储位置，看名字就知道书数据目录。在你的系统中检查这个目录是否存在，如果不存在手动创建，并且给予可写权限。
+clientPort 客户端连接的端口。不同的服务器可以设置不同的监听端口，默认是2181
+```
 
