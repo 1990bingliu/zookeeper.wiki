@@ -12,6 +12,7 @@ cd zookeeper-3.4.14
 3. 配置zoo.cfg
 ```
 cp conf/zoo_sample.cfg conf/zoo.cfg
+gedit conf/zoo.cfg
 ```
 
 
