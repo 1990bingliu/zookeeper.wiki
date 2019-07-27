@@ -59,3 +59,10 @@ ephemeralOwner = 0x0
 dataLength = 3
 numChildren = 0
 ```
+
+4. 删除某个znode `$ delete /<node_name>`
+```
+[zk: localhost:2181(CONNECTED) 64] delete /username
+[zk: localhost:2181(CONNECTED) 65] ls /
+[zookeeper]
+```
