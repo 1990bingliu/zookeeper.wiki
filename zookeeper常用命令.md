@@ -12,7 +12,9 @@
 [zk: localhost:2181(CONNECTED) 58] create /username bing
 Created /username
 ```
-创建临时节点，加参数 `-e` 及 `$ create -e /<node> <data>`
+创建临时节点，加参数 `-e` 及 `$ create -e /<node> <data>` 
+
+当客户端连接断开后，则自动删除
 
 3. 获取节点数据 `$ get /<node_name>`
 ```
@@ -67,3 +69,4 @@ numChildren = 0
 [zk: localhost:2181(CONNECTED) 65] ls /
 [zookeeper]
 ```
+delete只能删除没有子节点的数据，如需要递归删除则应使用 `rmr /<node>`
